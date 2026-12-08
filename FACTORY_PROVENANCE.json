@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "framework": "react-native",
+    "repo_name": "react-native-garantia-a-mano",
+    "app_name": "garantia_a_mano",
+    "project_dir": "projects/garantia-a-mano",
+    "description": "Prepara evidencia y registra contactos de reclamos de garant\u00eda con React Native, Expo y MobileLab SQLite."
+  },
+  "source_sha": "7e81c8a4541ce44a25382d7b8a738481ee72ec19",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/48073192225",
+  "sdk": {
+    "node": "v22.23.5",
+    "packages": {
+      "expo": "~58.1.1",
+      "expo-status-bar": "~58.0.0",
+      "react": "19.3.0",
+      "react-native": "0.88.1",
+      "react-native-safe-area-context": "~5.11.1"
+    }
+  },
+  "tests_passed": 15,
+  "coverage_lines": {
+    "hit": 164,
+    "found": 236
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "expo-android-bundle",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "npm audit",
+    "scope": "production",
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 3,
+      "high": 0,
+      "critical": 0,
+      "total": 3
+    }
+  },
+  "source_digest": "4f32f60a3c77bf397711393c4604b1f83c0f6aeae3685e0bf6858dccf207e2ea"
+}

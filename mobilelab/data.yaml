@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  warranties:
+    path: /api/warranties
+    id: id
+    seed: seeds/warranties.json

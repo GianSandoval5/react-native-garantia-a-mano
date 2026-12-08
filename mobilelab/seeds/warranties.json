@@ -1,0 +1,21 @@
+[
+  {
+    "id": "demo-blender",
+    "title": "Licuadora de demostración",
+    "category": "appliance",
+    "seller": "Tienda Ejemplo",
+    "provider": "Fabricante Ejemplo",
+    "summary": "Modelo DEMO-24. El motor se detiene; datos totalmente sintéticos.",
+    "coverageEndsAt": "2027-06-30T12:00:00.000Z",
+    "createdAt": "2026-12-08T12:00:00.000Z",
+    "status": "prepared",
+    "evidence": [
+      {"id":"receipt-1","kind":"receipt","title":"Comprobante DEMO-001","detail":"Compra sintética del 30 jun 2026.","confirmed":true},
+      {"id":"warranty-1","kind":"warranty","title":"Cobertura escrita","detail":"Reparación según documento de demostración.","confirmed":false},
+      {"id":"product-1","kind":"product","title":"Modelo y serie","detail":"DEMO-24 / SERIE-FICTICIA.","confirmed":false}
+    ],
+    "contacts": [
+      {"id":"contact-1","prompt":"Chat de demostración: solicité revisión","answer":"Caso ficticio CASE-100."}
+    ]
+  }
+]

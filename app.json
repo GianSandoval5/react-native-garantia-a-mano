@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Garantía a Mano",
+    "slug": "garantia-a-mano",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.giansandoval.garantiaamano"
+    },
+    "ios": {
+      "bundleIdentifier": "com.giansandoval.garantiaamano",
+      "supportsTablet": true
+    }
+  }
+}
